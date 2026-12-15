@@ -1,139 +1,240 @@
-<!---------------------START------------------------------>
-[t3]: https://text.media.giphy.com/v1/media/giphy.gif?token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJrZXkiOiJwcm9kLTIwMjAtMDQtMjIiLCJzdHlsZSI6ImgxdGl0bGUiLCJ0ZXh0IjoiRnVycW9uJTIwRmx5bm4lMjBpcyUyMGhlcmUhJTIwTGV0J3MlMjBDb2RlISIsImlhdCI6MTczMDI0NjExNX0.Ck6TMt3P1A2X_mx-AZMcyzDkqze1cs5hueOurb1es_g
-[fd]:https://cmalf.github.io
-[tp-tx-lk]: https://readme-typing-svg.demolab.com
-[h2]: https://readme-typing-svg.demolab.com?font=Playfair+Display&size=25&pause=1000&color=F1F5F7&Center=true&width=435&lines=%E1%9D%B0.%E1%90%9F%E2%9D%97%EF%B8%8FCoding+is+My+Canvas...
-[sk]: https://img.shields.io/badge/Skills-Programming_Languages-informational.svg?&color=B22222&style=plastic
-[skm]: https://img.shields.io/badge/I'm%20proficient%20in%20:%20-cyan
-[mr-sklst]: https://img.shields.io/badge/Currently%20expanding%20my%20skillset%20to%20include%20:%20-cyan
-[m-trs]: https://img.shields.io/badge/My_interests_include_:_-cyan
-[hck]: https://img.shields.io/badge/Hackintosh-cyan
-[wc]:https://img.shields.io/badge/Web_Scraping-grey
-[blk]:https://img.shields.io/badge/blockchain-blue
-[eh]:https://img.shields.io/badge/Ethical_Hacking-white
-[bs]:https://img.shields.io/badge/Bot_Script-grey
-[ar]: https://img.shields.io/badge/%20⤵%20-007ACC
-[st]: https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&width=435&lines=%F0%9F%93%9A+%EF%BC%B3%EF%BC%B4%EF%BC%A1%EF%BC%B4%EF%BC%B3
-[tr]: https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&width=435&lines=%F0%9F%8E%96%EF%B8%8F+%EF%BC%B4%EF%BC%B2%EF%BC%AF%EF%BC%B0%EF%BC%A8%EF%BC%B9
-[cn]: https://readme-typing-svg.demolab.com?font=Playfair+Display&pause=1000&width=435&lines=%F0%9F%AB%B1%F0%9F%8F%BC%E2%80%8D%F0%9F%AB%B2%F0%9F%8F%BB+%EF%BC%A7%EF%BC%A5%EF%BC%B4+%EF%BC%A9%EF%BC%AE+%EF%BC%B4%EF%BC%AF%EF%BC%B5%EF%BC%A3%EF%BC%A8
-[stt-lk]: https://github.com/Pranesh-2005/github-readme-stats-fast
-[str-lk]: https://git.io/streak-stats
-[tg-clk]: https://t.me/+1C6KHwq4HWE4OThl
-[tg-c]: https://img.shields.io/badge/Telegram_Channel:-The_Digital_Alchemist_(CMALF)-B22222.svg?&style=for-the-badge&logo=Telegram&logoColor=blue&color=blue
-[tg-g]: https://img.shields.io/badge/Telegram_Group:-TDA_(CMALF)_Chat-B22222.svg?&style=for-the-badge&logo=Telegram&logoColor=blue&color=gold
-[tg-glk]: https://t.me/+O_0eLwojWD03MDU1
-[stts]: https://github-readme-stats-fast.vercel.app/api?username=cmalf&theme=vision-friendly-dark&rank_icon=github
-[strk]: https://streak-stats.demolab.com?user=cmalf&theme=highcontrast&hide_border=false
-[tl]: https://github-readme-stats-fast.vercel.app/api/top-langs/?username=cmalf&layout=compact&hide_progress=false&theme=highcontrast
-[bash]: https://img.shields.io/badge/Shell_script-121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white
-[php]: https://img.shields.io/badge/PHP-777BB4.svg?style=for-the-badge&logo=php&logoColor=white
-[py]: https://img.shields.io/badge/Python-14354C.svg?style=for-the-badge&logo=python&logoColor=white
-[jv]: https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=java&logoColor=white
-[js]: https://img.shields.io/badge/JavaScript-323330.svg?style=for-the-badge&logo=javascript&logoColor=F7DF1E
-[ts]: https://img.shields.io/badge/TypeScript-007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white
-[njs]: https://img.shields.io/badge/Node.js-43853D.svg?style=for-the-badge&logo=node.js&logoColor=white
-[go]: https://img.shields.io/badge/Go-00ADD8.svg?style=for-the-badge&logo=go&logoColor=white
-[rb]: https://img.shields.io/badge/Ruby-CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white
-[rs]: https://img.shields.io/badge/Rust-000000.svg?style=for-the-badge&logo=rust&logoColor=white
-[c]: https://img.shields.io/badge/C-00599C.svg?logo=c&style=for-the-badge&logoColor=white
-[c#]: https://img.shields.io/badge/C%23-239120.svg?style=for-the-badge&logo=c-sharp&logoColor=white
-[c++]: https://img.shields.io/badge/C++-00599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white
-[pl]: https://img.shields.io/badge/Perl-39457E.svg?style=for-the-badge&logo=perl&logoColor=white
-[lua]: https://img.shields.io/badge/Lua-2C2D72.svg?style=for-the-badge&logo=lua&logoColor=white
-[swift]: https://img.shields.io/badge/Swift-CC342D.svg?style=for-the-badge&logo=swift&logoColor=white
-[reactjs]: https://img.shields.io/badge/ReactJs-00ADD8.svg?style=for-the-badge&logo=react&logoColor=white
-[nextjs]: https://img.shields.io/badge/NextJs-007ACC.svg?style=for-the-badge&logo=next&logoColor=white
-[ig-lk]: https://instagram.com/thesilentreal
-[trd-lk]: https://threads.net/thesilentreal
-[x-lk]: https://x.com/furqonflynn
-[dc-lk]: https://discord.com/user/968987915596202065
-[tg-lk]: https://telegram.me/djagocuan
-[ms-lk]: https://mastodon.social/@furqonflynn
+<!---------------------START-CONFIG----------------------->
+<!-- Links -->
 [gh-lk]: https://github.com/cmalf
-[ig]: https://img.shields.io/badge/Instagram-E4405F.svg?style=for-the-badge&logo=instagram&logoColor=white
-[trd]: https://img.shields.io/badge/Threads-000033.svg?style=for-the-badge&logo=threads&logoColor=white
-[x]: https://img.shields.io/badge/Twitter-1DA1F2.svg?style=for-the-badge&logo=twitter&logoColor=white
-[dc]: https://img.shields.io/badge/Discord-7289DA.svg?style=for-the-badge&logo=discord&logoColor=white
-[tg]: https://img.shields.io/badge/Telegram-2CA5E0.svg?style=for-the-badge&logo=telegram&logoColor=white
-[gh]: https://img.shields.io/badge/Github-100000.svg?style=for-the-badge&logo=github&logoColor=white
-[ms]: https://img.shields.io/badge/-MASTODON-%232B90D9?style=for-the-badge&logo=mastodon&logoColor=white
-[ml]: mailto:xcmalf@gmail.com
-[ml-b]:https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white
-[cff]: https://readme-typing-svg.herokuapp.com?font=Creepster&size=25&color=FFFFFF&center=false&lines=Buy+Me+Coffee! 
-[cffx]: https://readme-typing-svg.demolab.com?font=Fira+Code&pause=1000&color=F7BB36&center=true&vCenter=true&width=435&lines=%F0%9F%A4%8E+BUY+ME+COFFEE+%F0%9F%A4%8E
-[spp-b]: https://img.shields.io/badge/‎APPRECIATE_YOUR-SUPPORT-000033.svg?&style=for-the-badge&logo=GitHub-Sponsors&logoColor=FF8C00&color=gold
-[eth-pol]: https://github.com/cmalf/cmalf/blob/main/QR-Code/Support.md
-[btc]: https://github.com/cmalf/cmalf/blob/main/QR-Code/Support.md
-[sol]: https://github.com/cmalf/cmalf/blob/main/QR-Code/Support.md
-[eth-b]: https://img.shields.io/badge/ETH-0x07Fe74030B01B1F9A9c2699929d7CAFDa66Ebf06-informational.svg?&style=for-the-badge&color=blue
-[ethx]: https://img.shields.io/badge/Evm-0xbeD69b650fDdB6FBB528B0fF7a15C24DcAd87FC4-blue?&style=for-the-badge&logo=Ethereum&logoColor=blue
-[btc-b]: https://img.shields.io/badge/Bitcoin-bc1qje4a58m2mu4fg28l3z34nk5f2ftkmm5p7mr50d-FF8C00.svg?&style=for-the-badge&logo=bitcoin&logoColor=FF8C00
-[sol-b]: https://img.shields.io/badge/SOL-SoLMyRa3FGfjSD8ie6bsXK4g4q8ghSZ4E6HQzXhyNGG-9B59B6.svg?&style=for-the-badge&logo=solana&logoColor=9B59B6
+[fd]: https://cmalf.github.io
 [vs-lk]: https://github.com/antonkomarev/github-profile-views-counter
-[vws]: https://komarev.com/ghpvc/?username=cmalf&label=Profile%20views&color=00CED1&style=plastic
-[tph-lk]: https://github.com/ryo-ma/github-profile-trophy
-[tph]: https://github-profile-trophy.vercel.app/?username=cmalf&theme=chalk&no-bg=true&margin-w=15
-[gp]: https://img.shields.io/badge/Github_Page:-CMALF_Pages-B22222.svg?logo=github&logoColor=white&color=B22222
-[bn-b]: https://img.shields.io/badge/BINANCE_PAY_ID_:_745454545_.svg?&style=for-the-badge&logo=Github&logoColor=FF8C00&color=gold
-[bn]: https://img.shields.io/badge/BINANCE_PAY_ID_:_96771283-000033.svg?&style=for-the-badge&logo=GitHub-Sponsors&logoColor=FF8C00&color=gold
-[bn-lk]: https://github.com/cmalf/cmalf/blob/main/QR-Code/Binance-pay-code.jpeg
-<!-------END-Configuration--------STARTING_h1----------->
+[tp-tx-lk]: https://readme-typing-svg.demolab.com
+
+<!-- Dynamic Typography & Headers -->
+[hero-title]: https://readme-typing-svg.demolab.com?font=Playfair+Display&weight=600&size=28&pause=1500&color=E6EDF3&center=true&vCenter=true&width=650&lines=Cmalf+%E2%80%94+Language-Agnostic+Software+Engineer;Architecting+Scalable+%26+Resilient+Systems;Coding+is+My+Canvas...
+[h-skills]: https://readme-typing-svg.demolab.com?font=Playfair+Display&size=20&pause=1500&color=38BDF8&center=true&vCenter=true&width=900&lines=%E2%9C%A6+TECHNICAL+ARSENAL+%26+DOMAINS
+[h-stats]: https://readme-typing-svg.demolab.com?font=Playfair+Display&size=20&pause=1500&color=38BDF8&center=true&vCenter=true&width=900&lines=%E2%9C%A6+ENGINEERING+METRICS+%26+ACTIVITY
+[h-connect]: https://readme-typing-svg.demolab.com?font=Playfair+Display&size=20&pause=1500&color=38BDF8&center=true&vCenter=true&width=900&lines=%E2%9C%A6+CONNECT+%26+COLLABORATE
+[sec-supp]: https://readme-typing-svg.demolab.com?font=Playfair+Display&size=20&pause=1000&color=D29922&center=true&vCenter=true&width=700&lines=%E2%9C%A6+FUEL+THE+CRAFT+(SUPPORT)
+
+<!-- Header Widgets -->
+[vws]: https://komarev.com/ghpvc/?username=cmalf&label=PROFILE+VIEWS&color=0F172A&style=for-the-badge
+[gp]: https://img.shields.io/badge/PORTFOLIO-CMALF.GITHUB.IO-0F172A?style=for-the-badge&logo=githubpages&logoColor=38BDF8
+<!---------------------END-CONFIG------------------------->
 
 <div align="center">
-  
-[![vs-lk][vws]][vs-lk]
 
-<!--[![gh-lk][t3]][gh-lk]-->
+  <!-- Dynamic Fancy Header -->
+  [![Cmalf][hero-title]][tp-tx-lk]
 
-<!-----------------------me-and-gale-------------------->
-<!--<img src="https://github.com/user-attachments/assets/9447336d-d602-4cb8-afb2-82058d4aa34c" widht=400 height=465 > -->
-<!--![still awake](https://github.com/user-attachments/assets/2d1c7b36-d6f8-476f-8003-2dc3e34f78c3)-->
-<img src="https://github.com/user-attachments/assets/2d1c7b36-d6f8-476f-8003-2dc3e34f78c3" widht=400 height=465 >
-<!--[![Check out cmalf's profile on stardev.io](https://i.pinimg.com/originals/90/70/32/9070324cdfc07c68d60eed0c39e77573.gif)](https://stardev.io/developers/cmalf)
-<!-----------------------me-and-gale--------------------[<img src="https://github.com/user-attachments/assets/93f783fe-2563-4ba3-a378-b47c49119506" title="prompt=(anime art of A man carefully cleaning his pet frog's tank, ensuring its health and happiness:1.2), masterpiece, 4k, best quality, anime art
-negativePrompt=(worst quality, low quality:1.3), , low-quality, deformed, text, poorly drawn, hilariously bad drawing, bad 3D render
-guidanceScale=7
-seed=752697701" width="100" height="100" style="float: right; margin-left: 10px;"/>&nbsp;](https://github.com/user-attachments/assets/93f783fe-2563-4ba3-a378-b47c49119506) [<img src="galebino/galebino-2.jpeg" title="I adopted Galebino as a tiny pacman frog tadpole on June 16, 2023. It's been a joy watching him grow." alt="packman_frog" width="100" height="100" style="float: right; margin-left: 10px;"/>&nbsp;](https://www.instagram.com/stories/highlights/17945324393890000/) <br>
-𝘐 𝘢𝘥𝘰𝘳𝘦 𝘩𝘪𝘮 [𓂋⤴](https://raw.githubusercontent.com/cmalf/cmalf/refs/heads/main/galebino/galebino-2.jpeg)
-<!------------------------about-me---------------------->
-<div align=left >
-<br>  
- 
-[![fd][gp]][fd] <br>
-<!--
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Eczar&pause=1000&color=EFF7E5&width=435&lines=%F0%9F%93%8C++Dedicated+to+the+vision+of+its+original+creator%2C;%F0%9F%93%8C++and+managed+by+the+DJG+Group.)](https://git.io/typing-svg)
--->
-<div align=left > <hr>
+  <!-- Minimalist Status & Portfolio Bar -->
+  [![Profile Views][vws]][vs-lk] [![Portfolio][gp]][fd]
 
-Hi, I’m [`Cmalf`](https://github.com/cmalf) 👋. I see programming languages as tools, and I believe the best solutions come from choosing the right tool for the job. <br> As a language-agnostic developer, my focus is on applying core engineering principles to build robust, scalable, and effective software. <br> I’m passionate about solving complex problems and always eager to collaborate. 🤝
-<hr>
+  <br><br>
 
-<!------------------------skill------------------------->
-[![tp-tx-lk][h2]][tp-tx-lk] <br>
-![sk] <br><br>
-![skm] ![ar] <br><br> [![gh-lk][bash]][gh-lk] [![gh-lk][php]][gh-lk] [![gh-lk][py]][gh-lk] [![gh-lk][js]][gh-lk] [![gh-lk][ts]][gh-lk] [![gh-lk][njs]][gh-lk] [![gh-lk][go]][gh-lk] [![gh-lk][rb]][gh-lk] [![gh-lk][pl]][gh-lk] [![gh-lk][lua]][gh-lk] [![gh-lk][jv]][gh-lk]  [![gh-lk][rs]][gh-lk] [![gh-lk][swift]][gh-lk] [![gh-lk][reactjs]][gh-lk] [![gh-lk][nextjs]][gh-lk] <hr>
-![mr-sklst] ![ar] <br><br> [![gh-lk][c]][gh-lk] [![gh-lk][c#]][gh-lk] [![gh-lk][c++]][gh-lk] <hr>
-![m-trs] ![ar] <br><br> ![wc] ![blk] ![eh] ![hck] ![bs]
-<hr>
+  <!-- Hero Showcase: Visual + Philosophy Side-by-Side -->
+  <table width="100%">
+    <tr>
+      <td width="42%" align="center">
+        <img src="assets/hero.gif" width="400" alt="Cmalf Visual" />
+        <br>
+        <sub><i>"Still awake, crafting logic into art."</i></sub>
+      </td>
+      <td width="58%" align="left">
+        <h3>👋 Hello, I'm <a href="https://github.com/cmalf">Cmalf</a></h3>
+        <p>
+          I view programming languages purely as instruments—the true art lies in selecting the right tool for the architecture at hand.
+        </p>
+        <p>
+          As a <b>language-agnostic developer</b>, my core focus is applying foundational engineering principles to build <b>robust, scalable, and high-performance software</b>. Whether it's low-level automation, distributed systems, or Web3 ecosystems, I thrive on solving complex problems and collaborating on meaningful projects.
+        </p>
+        <blockquote>
+          <i>"Simplicity is about subtracting the obvious and adding the meaningful."</i>
+        </blockquote>
+      </td>
+    </tr>
+  </table>
 
-<!------------------------stats------------------------->
-[![gh-lk][st]][gh-lk] <br>
-[![stt-lk][stts]][stt-lk]
-[![str-lk][strk]][str-lk]
-[![stt-lk][tl]][stt-lk] <hr>
-<!------------------------trophy------------------------
-[![gh-lk][tr]][gh-lk]
-[![tph-lk][tph]][tph-lk]
-<!------------------------contact----------------------->
-[![gh-lk][cn]][gh-lk] <br>
-[![tg-lk][tg]][tg-lk] [![ml][ml-b]][ml]  [![gh-lk][gh]][gh-lk] <hr>
-<!------------------------support----------------------->
-[![gh-lk][spp-b]][gh-lk]
-|[![tp-tx-lk][cffx]][tp-tx-lk]|🤎|
-| -------- | ------- |
-[![eth-pol][ethx]][eth-pol]|🍵|
-|[![btc][btc-b]][btc]|☕️|
-|[![sol][sol-b]][sol]|🍵|
-|<img src="https://github.com/user-attachments/assets/7fcab578-b4e7-4709-9732-0be09a15116b" widht=150 height=250 > [![bn-lk][bn]][bn-lk]|🔶| <hr>
-<!-------------------------END-------------------------->
+  <br>
+
+  <!-- TECHNICAL ARSENAL SECTION -->
+  [![Technical Arsenal][h-skills]][gh-lk]
+
+  <table width="100%">
+    <thead>
+      <tr>
+        <th width="25%" align="center">Category</th>
+        <th width="75%" align="left">Technologies & Domains</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center"><strong>Core Stack</strong><br /><sub><em>Production & Scripting</em></sub></td>
+        <td>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Python-1E293B?style=for-the-badge&logo=python&logoColor=38BDF8" alt="Python" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/JavaScript-1E293B?style=for-the-badge&logo=javascript&logoColor=F7DF1E" alt="JavaScript" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/TypeScript-1E293B?style=for-the-badge&logo=typescript&logoColor=38BDF8" alt="TypeScript" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Node.js-1E293B?style=for-the-badge&logo=node.js&logoColor=4ADE80" alt="Node.js" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Go-1E293B?style=for-the-badge&logo=go&logoColor=00ADD8" alt="Go" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Rust-1E293B?style=for-the-badge&logo=rust&logoColor=F97316" alt="Rust" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/PHP-1E293B?style=for-the-badge&logo=php&logoColor=A78BFA" alt="PHP" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Java-1E293B?style=for-the-badge&logo=openjdk&logoColor=FB923C" alt="Java" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Ruby-1E293B?style=for-the-badge&logo=ruby&logoColor=F43F5E" alt="Ruby" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Shell_Script-1E293B?style=for-the-badge&logo=gnu-bash&logoColor=E2E8F0" alt="Bash" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Lua-1E293B?style=for-the-badge&logo=lua&logoColor=60A5FA" alt="Lua" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Perl-1E293B?style=for-the-badge&logo=perl&logoColor=93C5FD" alt="Perl" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Swift-1E293B?style=for-the-badge&logo=swift&logoColor=F97316" alt="Swift" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/React-1E293B?style=for-the-badge&logo=react&logoColor=38BDF8" alt="React" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/Next.js-1E293B?style=for-the-badge&logo=next.js&logoColor=FFFFFF" alt="Next.js" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center"><strong>Expanding Horizons</strong><br /><sub><em>Systems & Low-Level</em></sub></td>
+        <td>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/C-0F172A?style=for-the-badge&logo=c&logoColor=60A5FA" alt="C" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/C++-0F172A?style=for-the-badge&logo=c%2B%2B&logoColor=3B82F6" alt="C++" /></a>
+        <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/C%23-0F172A?style=for-the-badge&logo=csharp&logoColor=A855F7" alt="C#" /></a>
+        </td>
+      </tr>
+      <tr>
+        <td align="center"><strong>Specialized Focus</strong><br /><sub><em>Research & R&D</em></sub></td>
+        <td>
+        <img src="https://img.shields.io/badge/Blockchain_Architecture-0F172A?style=flat-square&logo=ethereum&logoColor=38BDF8" alt="Blockchain" />
+        <img src="https://img.shields.io/badge/Ethical_Hacking_%26_Security-0F172A?style=flat-square&logo=kalilinux&logoColor=F43F5E" alt="Ethical Hacking" />
+        <img src="https://img.shields.io/badge/Data_Extraction_%26_Scraping-0F172A?style=flat-square&logo=databricks&logoColor=FBBF24" alt="Web Scraping" />
+        <img src="https://img.shields.io/badge/Automation_%26_Bot_Systems-0F172A?style=flat-square&logo=probot&logoColor=4ADE80" alt="Bot Systems" />
+        <img src="https://img.shields.io/badge/Hackintosh_%26_OS_Tuning-0F172A?style=flat-square&logo=apple&logoColor=E2E8F0" alt="Hackintosh" />
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <br />
+
+  <!-- ANALYTICS & METRICS SECTION -->
+  [![Engineering Metrics][h-stats]][gh-lk]
+
+  <table width="100%">
+    <tr>
+      <td align="center" valign="middle" width="50%">
+        <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">
+          <img src="https://github-readme-stats-fast.vercel.app/api?username=cmalf&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=FBBF24&rank_icon=github" height="175" alt="GitHub Stats" />
+        </a>
+      </td>
+      <td align="center" valign="middle" width="50%">
+        <a href="https://github.com/Pranesh-2005/github-readme-stats-fast">
+          <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=cmalf&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8" height="175" alt="Top Languages" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center">
+        <a href="https://git.io/streak-stats">
+          <img src="https://streak-stats.demolab.com?user=cmalf&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=FBBF24&currStreakLabel=38BDF8" alt="GitHub Streak" />
+        </a>
+      </td>
+    </tr>
+  </table>
+
+  <br />
+
+  <!-- CONNECT & SOCIALS SECTION -->
+  [![Connect & Collaborate][h-connect]][gh-lk]
+
+  <p>
+    Open for technical discussions, open-source collaborations, and architectural inquiries.
+  </p>
+
+  <p>
+    <a href="mailto:cmalfdev@gmail.com"><img src="https://img.shields.io/badge/Email-0F172A?style=for-the-badge&logo=gmail&logoColor=EA4335" alt="Email" /></a>
+    <a href="https://github.com/cmalf"><img src="https://img.shields.io/badge/GitHub-0F172A?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
+    <a href="https://x.com/zoodv"><img src="https://img.shields.io/badge/X_(Twitter)-0F172A?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>
+    <a href="https://instagram.com/cmalf.dev"><img src="https://img.shields.io/badge/Instagram-0F172A?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
+    <a href="https://threads.net/@cmalf.dev"><img src="https://img.shields.io/badge/Threads-0F172A?style=for-the-badge&logo=threads&logoColor=FFFFFF" alt="Threads" /></a>
+    <a href="https://mastodon.social/@cmalfdev"><img src="https://img.shields.io/badge/Mastodon-0F172A?style=for-the-badge&logo=mastodon&logoColor=6364FF" alt="Mastodon" /></a>
+  </p>
+
+  <br />
+
+  <!-- Section: Support (Clean & Collapsible) -->
+  [![Fuel the Craft][sec-supp]][tp-tx-lk]
+
+  <details>
+    <summary><b>☕ Click to view Crypto & Direct Support Channels</b></summary>
+    <br>
+    <table width="100%">
+      <tr>
+        <td align="center" valign="middle" width="20%">
+          <img src="assets/Binance.png" width="130" alt="Binance QR" style="border-radius: 8px;" />
+          <br /><br />
+          <img src="https://img.shields.io/badge/BINANCE_PAY_ID_96771283-0F172A?style=for-the-badge&logo=binance&logoColor=FBBF24" alt="Binance Pay ID" />
+          <br />
+          <sub><em>Scan via Binance App</em></sub>
+        </td>
+        <td align="center" valign="middle" width="20%">
+          <img src="assets/paypal.png" width="130" alt="PayPal QR" style="border-radius: 8px;" />
+          <br /><br />
+          <img src="https://img.shields.io/badge/PAYPAL_DIRECT_TRANSFER-0F172A?style=for-the-badge&logo=paypal&logoColor=38BDF8" alt="PayPal" />
+          <br />
+          <sub><em>Scan via PayPal App</em></sub>
+        </td>
+        <td align="center" valign="middle" width="20%">
+          <img src="assets/qr-evm.png" width="130" alt="EVM QR" style="border-radius: 8px;" />
+          <br /><br />
+          <img src="https://img.shields.io/badge/EVM-ETH_%2F_BSC_%2F_Polygon-0F172A?style=for-the-badge&logo=ethereum&logoColor=627EEA" alt="EVM Network" />
+          <br />
+          <sub><em>Scan with any EVM wallet</em></sub>
+        </td>
+        <td align="center" valign="middle" width="20%">
+          <img src="assets/qr-btc.png" width="130" alt="Bitcoin QR" style="border-radius: 8px;" />
+          <br /><br />
+          <img src="https://img.shields.io/badge/Bitcoin-BTC-0F172A?style=for-the-badge&logo=bitcoin&logoColor=F7931A" alt="Bitcoin" />
+          <br />
+          <sub><em>Scan with BTC wallet</em></sub>
+        </td>
+        <td align="center" valign="middle" width="20%">
+          <img src="assets/qr-sol.png" width="130" alt="Solana QR" style="border-radius: 8px;" />
+          <br /><br />
+          <img src="https://img.shields.io/badge/Solana-SOL-0F172A?style=for-the-badge&logo=solana&logoColor=9945FF" alt="Solana" />
+          <br />
+          <sub><em>Scan with SOL wallet</em></sub>
+        </td>
+      </tr>
+    </table>
+
+<br>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/EVM_Network-ETH_%2F_BSC_%2F_Polygon-0F172A?style=for-the-badge&logo=ethereum&logoColor=627EEA" alt="EVM Network" />
+
+</div>
+
+```bash
+0xE922320E9eF8487F78849362CF3e61d5dc52D6e9
+```
+<div align="center">
+
+<img src="https://img.shields.io/badge/Bitcoin-BTC-0F172A?style=for-the-badge&logo=bitcoin&logoColor=F7931A" alt="Bitcoin" />
+
+</div>
+
+```text
+bc1qqj8qfq0vhjr45fqhvrvsh4rfj7fes69qd7pckl
+```
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/Solana-SOL-0F172A?style=for-the-badge&logo=solana&logoColor=9945FF" alt="Solana" />
+
+</div>
+
+```text
+CMALF2xvsZPE6ygTnQgj25pCjdDryewYJWXpRw4fqfM3
+```
+
+  </details>
+</div>
+<div align="center">
+  <br>
+  <hr>
+  <sub>Crafted with precision by <a href="https://github.com/cmalf"><b>Cmalf</b></a> • <i>The Digital Alchemist</i></sub>
+
+</div>
+<!-------------------------END---------------------------->
 
