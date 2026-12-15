@@ -157,84 +157,77 @@
   <details>
     <summary><b>☕ Click to view Crypto & Direct Support Channels</b></summary>
     <br>
-    <table width="100%">
-      <tr>
-        <td align="center" valign="middle" width="20%">
-          <img src="assets/Binance.png" width="130" alt="Binance QR" style="border-radius: 8px;" />
-          <br /><br />
-          <img src="https://img.shields.io/badge/BINANCE_PAY_ID_96771283-0F172A?style=for-the-badge&logo=binance&logoColor=FBBF24" alt="Binance Pay ID" />
-          <br />
-          <sub><em>Scan via Binance App</em></sub>
-        </td>
-        <td align="center" valign="middle" width="20%">
-          <img src="assets/paypal.png" width="130" alt="PayPal QR" style="border-radius: 8px;" />
-          <br /><br />
-          <img src="https://img.shields.io/badge/PAYPAL_DIRECT_TRANSFER-0F172A?style=for-the-badge&logo=paypal&logoColor=38BDF8" alt="PayPal" />
-          <br />
-          <sub><em>Scan via PayPal App</em></sub>
-        </td>
-        <td align="center" valign="middle" width="20%">
-          <img src="assets/qr-evm.png" width="130" alt="EVM QR" style="border-radius: 8px;" />
-          <br /><br />
-          <img src="https://img.shields.io/badge/EVM-ETH_%2F_BSC_%2F_Polygon-0F172A?style=for-the-badge&logo=ethereum&logoColor=627EEA" alt="EVM Network" />
-          <br />
-          <sub><em>Scan with any EVM wallet</em></sub>
-        </td>
-        <td align="center" valign="middle" width="20%">
-          <img src="assets/qr-btc.png" width="130" alt="Bitcoin QR" style="border-radius: 8px;" />
-          <br /><br />
-          <img src="https://img.shields.io/badge/Bitcoin-BTC-0F172A?style=for-the-badge&logo=bitcoin&logoColor=F7931A" alt="Bitcoin" />
-          <br />
-          <sub><em>Scan with BTC wallet</em></sub>
-        </td>
-        <td align="center" valign="middle" width="20%">
-          <img src="assets/qr-sol.png" width="130" alt="Solana QR" style="border-radius: 8px;" />
-          <br /><br />
-          <img src="https://img.shields.io/badge/Solana-SOL-0F172A?style=for-the-badge&logo=solana&logoColor=9945FF" alt="Solana" />
-          <br />
-          <sub><em>Scan with SOL wallet</em></sub>
-        </td>
-      </tr>
-    </table>
+<details>
+  <summary><img src="https://img.shields.io/badge/BINANCE_PAY_DIRECT_TRANSFER-0F172A?style=for-the-badge&logo=binance&logoColor=FBBF24" alt="Binance Pay ID" /></summary>
+  <br>
+  <img src="assets/Binance.png" width="220" alt="Binance QR" style="border-radius: 8px;" />
+  <br>
+  <sub><em>Scan via Binance App | BINANCE PAY ID ↓</em></sub> 
+  
+```text
+96771283
+```
+</details>
 
-<br>
+<details>
+  <summary><img src="https://img.shields.io/badge/PAYPAL_DIRECT_TRANSFER-0F172A?style=for-the-badge&logo=paypal&logoColor=38BDF8" alt="PayPal" /></summary>
+  <br>
+  <img src="assets/paypal.png" width="220" alt="PayPal QR" style="border-radius: 8px;" />
+  <br>
+  <sub><em>Scan via PayPal App</em></sub>
+</details>
 
-<div align="center">
+<details>
+  <summary><img src="https://img.shields.io/badge/Ethereum-EVM-0F172A?style=for-the-badge&logo=ethereum&logoColor=627EEA" alt="EVM Network" /></summary>
+  <br>
+  <img src="assets/qr-evm.png" width="220" alt="EVM QR" style="border-radius: 8px;" />
+  <br>
+  <sub><em>Scan with any EVM wallet</em></sub>
 
-<img src="https://img.shields.io/badge/EVM_Network-ETH_%2F_BSC_%2F_Polygon-0F172A?style=for-the-badge&logo=ethereum&logoColor=627EEA" alt="EVM Network" />
 
-</div>
 
-```bash
+```text
 0xE922320E9eF8487F78849362CF3e61d5dc52D6e9
 ```
-<div align="center">
 
-<img src="https://img.shields.io/badge/Bitcoin-BTC-0F172A?style=for-the-badge&logo=bitcoin&logoColor=F7931A" alt="Bitcoin" />
+</details>
 
-</div>
+<details>
+  <summary><img src="https://img.shields.io/badge/Bitcoin-BTC-0F172A?style=for-the-badge&logo=bitcoin&logoColor=F7931A" alt="Bitcoin" /></summary>
+  <br>
+  <img src="assets/qr-btc.png" width="220" alt="Bitcoin QR" style="border-radius: 8px;" />
+  <br>
+  <sub><em>Scan with BTC wallet</em></sub>
+
+
 
 ```text
 bc1qqj8qfq0vhjr45fqhvrvsh4rfj7fes69qd7pckl
 ```
 
-<div align="center">
+</details>
 
-<img src="https://img.shields.io/badge/Solana-SOL-0F172A?style=for-the-badge&logo=solana&logoColor=9945FF" alt="Solana" />
+<details>
+  <summary><img src="https://img.shields.io/badge/Solana-SOL-0F172A?style=for-the-badge&logo=solana&logoColor=9945FF" alt="Solana" /></summary>
+  <br>
+  <img src="assets/qr-sol.png" width="220" alt="Solana QR" style="border-radius: 8px;" />
+  <br>
+  <sub><em>Scan with SOL wallet</em></sub>
 
-</div>
+
 
 ```text
 CMALF2xvsZPE6ygTnQgj25pCjdDryewYJWXpRw4fqfM3
 ```
+
+</details>
 
   </details>
 </div>
 <div align="center">
   <br>
   <hr>
-  <sub>Crafted with precision by <a href="https://github.com/cmalf"><b>Cmalf</b></a> • <i>The Digital Alchemist</i></sub>
-
+  <sub>Crafted with precision by ❤️ <a href="https://github.com/cmalf"><b>Cmalf</b></a> • <i>The Digital Alchemist</i></sub>
 </div>
-<!-------------------------END---------------------------->
 
+<!-------------------------END---------------------------->
