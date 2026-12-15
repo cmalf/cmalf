@@ -30,12 +30,7 @@
   <!-- Hero Showcase: Visual + Philosophy Side-by-Side -->
   <table width="100%">
     <tr>
-      <td width="42%" align="center">
-        <img src="assets/hero.gif" width="400" alt="Cmalf Visual" />
-        <br>
-        <sub><i>"Still awake, crafting logic into art."</i></sub>
-      </td>
-      <td width="58%" align="left">
+      <td width="100%" align="left">
         <h3>👋 Hello, I'm <a href="https://github.com/cmalf">Cmalf</a></h3>
         <p>
           I view programming languages purely as instruments—the true art lies in selecting the right tool for the architecture at hand.
@@ -158,19 +153,20 @@
     <summary><b>☕ Click to view Crypto & Direct Support Channels</b></summary>
     <br>
 <details>
-  <summary><img src="https://img.shields.io/badge/BINANCE_PAY_DIRECT_TRANSFER-0F172A?style=for-the-badge&logo=binance&logoColor=FBBF24" alt="Binance Pay ID" /></summary>
+  <summary>🟡 <b>Binance Pay — Direct Transfer</b></summary>
   <br>
   <img src="assets/Binance.png" width="220" alt="Binance QR" style="border-radius: 8px;" />
   <br>
-  <sub><em>Scan via Binance App | BINANCE PAY ID ↓</em></sub> 
-  
+  <sub><em>Scan via Binance App | BINANCE PAY ID ↓</em></sub>
+
 ```text
 96771283
 ```
+
 </details>
 
 <details>
-  <summary><img src="https://img.shields.io/badge/PAYPAL_DIRECT_TRANSFER-0F172A?style=for-the-badge&logo=paypal&logoColor=38BDF8" alt="PayPal" /></summary>
+  <summary>🔵 <b>PayPal — Direct Transfer</b></summary>
   <br>
   <img src="assets/paypal.png" width="220" alt="PayPal QR" style="border-radius: 8px;" />
   <br>
@@ -178,7 +174,7 @@
 </details>
 
 <details>
-  <summary><img src="https://img.shields.io/badge/Ethereum-EVM-0F172A?style=for-the-badge&logo=ethereum&logoColor=627EEA" alt="EVM Network" /></summary>
+  <summary>🔷 <b>Ethereum — EVM</b></summary>
   <br>
   <img src="assets/qr-evm.png" width="220" alt="EVM QR" style="border-radius: 8px;" />
   <br>
@@ -193,7 +189,7 @@
 </details>
 
 <details>
-  <summary><img src="https://img.shields.io/badge/Bitcoin-BTC-0F172A?style=for-the-badge&logo=bitcoin&logoColor=F7931A" alt="Bitcoin" /></summary>
+  <summary>🟠 <b>Bitcoin — BTC</b></summary>
   <br>
   <img src="assets/qr-btc.png" width="220" alt="Bitcoin QR" style="border-radius: 8px;" />
   <br>
@@ -208,7 +204,7 @@ bc1qqj8qfq0vhjr45fqhvrvsh4rfj7fes69qd7pckl
 </details>
 
 <details>
-  <summary><img src="https://img.shields.io/badge/Solana-SOL-0F172A?style=for-the-badge&logo=solana&logoColor=9945FF" alt="Solana" /></summary>
+  <summary>🟣 <b>Solana — SOL</b></summary>
   <br>
   <img src="assets/qr-sol.png" width="220" alt="Solana QR" style="border-radius: 8px;" />
   <br>
@@ -221,6 +217,14 @@ CMALF2xvsZPE6ygTnQgj25pCjdDryewYJWXpRw4fqfM3
 ```
 
 </details>
+
+<br>
+
+
+
+
+
+
 
   </details>
 </div>
