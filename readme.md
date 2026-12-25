@@ -1,7 +1,7 @@
 <!---------------------START------------------------------>
 <!-- Links -->
 [gh-lk]: https://github.com/cmalf
-[fd]: https://cmalf.github.io
+[fd]: https://cmalf.is-a.dev/
 [vs-lk]: https://github.com/antonkomarev/github-profile-views-counter
 [tp-tx-lk]: https://readme-typing-svg.demolab.com
 [stt-lk]: https://github.com/Pranesh-2005/github-readme-stats-fast
@@ -23,7 +23,7 @@
 [vws]: https://komarev.com/ghpvc/?username=cmalf&label=PROFILE+VIEWS&color=0F172A&style=for-the-badge
 [gp]: https://img.shields.io/badge/PORTFOLIO-CMALF.GITHUB.IO-0F172A?style=for-the-badge&logo=githubpages&logoColor=38BDF8 -->
 [vws]: https://komarev.com/ghpvc/?username=cmalf&label=Profile%20views&color=11998e&style=plastic
-[gp]: https://img.shields.io/badge/Github_Page:-CMALF_Dev-B22222.svg?logo=github&logoColor=white&color=11998e
+[gp]: https://img.shields.io/badge/Website:-CMALF_Dev-B22222.svg?logo=github&logoColor=white&color=11998e
 [stts]: https://github-readme-stats-fast.vercel.app/api?username=cmalf&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8&icon_color=FBBF24&rank_icon=github
 [tl]: https://github-readme-stats-fast.vercel.app/api/top-langs/?username=cmalf&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=38BDF8
 [strk]: https://streak-stats.demolab.com?user=cmalf&theme=tokyonight&hide_border=true&background=0D1117&ring=38BDF8&fire=FBBF24&currStreakLabel=38BDF8
